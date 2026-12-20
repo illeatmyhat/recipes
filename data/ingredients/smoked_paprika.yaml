@@ -1,0 +1,20 @@
+id: smoked_paprika
+# Nutrition is from plain paprika — the closest SR Legacy entry; smoked paprika
+# is not in the SR Legacy dataset. They are nutritionally equivalent; "smoked"
+# is a processing/flavor difference, conveyed by the name and recipe note.
+fdc_id: 171329
+nutrition:
+  per_100g:
+    calories: 282
+    fat: 12.89
+    saturated_fat: 2.14
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 68
+    carbohydrates: 53.99
+    fiber: 34.9
+    sugars: 10.34
+    protein: 14.14
+    calcium: 229
+    iron: 21.14
+density_g_per_ml: null

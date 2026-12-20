@@ -1,0 +1,17 @@
+id: pumpkin_seeds
+fdc_id: 170556
+nutrition:
+  per_100g:
+    calories: 559
+    fat: 49.05
+    saturated_fat: 8.66
+    trans_fat: 0.064
+    cholesterol: 0
+    sodium: 7
+    carbohydrates: 10.71
+    fiber: 6
+    sugars: 1.4
+    protein: 30.23
+    calcium: 46
+    iron: 8.82
+density_g_per_ml: null

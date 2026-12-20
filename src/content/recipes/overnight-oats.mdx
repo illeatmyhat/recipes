@@ -1,0 +1,272 @@
+---
+title: Overnight Oats & Chia Seed Bowl
+slug: overnight-oats
+hero_image: ./images/overnight-oats.jpg
+locales: [en-US, ja-JP, zh-CN]
+customize_title: Customize your bowl
+pattern: >-
+  No cooking and no added sugar: rolled oats and chia soak in kefir overnight
+  and set into a thick, probiotic base. The fruit is the only sweetener and
+  the toppings carry the crunch — protein, fiber, and live cultures,
+  assembled in two minutes the night before.
+servings:
+  min: 1
+  max: 4
+  default: 1
+knobs:
+  texture:
+    kind: enum
+    label: Texture
+    why: >-
+      Chia is the gelling agent and kefir is what it gels — extra thick
+      scales the chia up and pulls the kefir back, for a bowl the spoon
+      stands up in.
+    values: [classic, extra_thick]
+    default: classic
+    optionLabels:
+      classic: Classic
+      extra_thick: Extra thick
+roles:
+  oats:
+    label: Oats
+    why: >-
+      The body of the bowl — rolled flakes soften overnight in the liquid
+      with no cooking at all. The cut is what matters, not the brand: it has
+      to be old-fashioned rolled.
+    range: { min: 1, max: 1 }
+    fills:
+      - id: rolled_oats
+        amount: { value: 35, unit: g }
+        default: true
+        note: >-
+          Old fashioned, classic, or regular rolled oats only. Quick and
+          instant oats dissolve into paste overnight; steel cut stays gritty
+          without cooking.
+        alias: oats
+  chia:
+    label: Chia seeds
+    why: >-
+      The setting agent — chia gels overnight and gives the bowl its pudding
+      body. Don't cut the amount: below this the bowl pours instead of
+      holding its shape.
+    range: { min: 1, max: 1 }
+    scale: { 'texture.extra_thick': 1.5 }
+    fills:
+      - id: chia_seeds
+        amount: { value: 15, unit: g }
+        default: true
+  liquid:
+    label: Liquid
+    why: >-
+      What the oats and chia drink overnight. Kefir brings the live cultures,
+      the protein, and the tang the whole bowl is balanced around — full-fat
+      sets the creamiest.
+    range: { min: 1, max: 1 }
+    scale: { 'texture.extra_thick': 0.8 }
+    fills:
+      - id: kefir_plain
+        amount: { value: 300, unit: ml }
+        default: true
+        note: Plain and unflavored. Shake well before pouring.
+        alias: kefir
+  vanilla:
+    label: Vanilla
+    why: Rounds the kefir's sourness toward dessert without adding sugar.
+    range: { min: 1, max: 1 }
+    fills:
+      - id: vanilla_extract
+        amount: { value: 2, unit: ml }
+        default: true
+        note: >-
+          Pure extract keeps indefinitely; imitation degrades after 2–4
+          years.
+        alias: vanilla
+  salt:
+    label: Salt
+    why: >-
+      A pinch against the tang — it balances the kefir the way salt balances
+      caramel. Don't skip it.
+    range: { min: 1, max: 1 }
+    fills:
+      - id: salt
+        amount: { value: 0.5, unit: g }
+        default: true
+        alias: salt
+  fruits:
+    label: Fruit
+    why: >-
+      The only sweetener in the bowl — there is no added sugar, so the fruit
+      carries the sweetness and most of the vitamins. One to three kinds is
+      the sweet spot; past that the base drowns.
+    range: { min: 1, max: 3 }
+    fills:
+      - id: strawberries
+        amount: { value: 80, unit: g }
+        default: true
+        note: Go mushy overnight — best added fresh in the morning.
+      - id: blueberries
+        amount: { value: 100, unit: g }
+        default: true
+        note: >-
+          Fresh or frozen. Frozen can go in the night before and is thawed by
+          morning.
+      - id: blackberries
+        amount: { value: 60, unit: g }
+        default: true
+        note: >-
+          More intense than the other berries, so a smaller amount. Frozen is
+          fine overnight.
+      - id: raspberries
+        amount: { value: 60, unit: g }
+        default: false
+        note: Disintegrate overnight — always add fresh.
+      - id: banana
+        amount: { value: 60, unit: g }
+        default: false
+        note: Browns overnight — always add fresh in the morning.
+      - id: kiwi
+        amount: { value: 70, unit: g }
+        default: false
+        note: Its enzymes turn the bowl bitter overnight — always add fresh.
+        alias: kiwi
+      - id: peach
+        amount: { value: 80, unit: g }
+        default: false
+        note: >-
+          Fresh browns overnight — add it in the morning. Frozen is fine from
+          the night before.
+      - id: mango
+        amount: { value: 80, unit: g }
+        default: false
+        note: >-
+          Frozen is cheaper and just as good — thaw it overnight in the
+          fridge.
+        alias: mango
+  toppings:
+    label: Toppings
+    why: >-
+      The base is uniformly soft, so toppings bring the contrast — crunch,
+      extra protein, or good fats. All optional; each one earns its spot a
+      different way.
+    range: { min: 0 }
+    fills:
+      - id: hemp_seeds
+        amount: { value: 15, unit: g }
+        default: true
+        note: >-
+          A complete protein — all nine essential amino acids — and it
+          disappears into the base. The best all-rounder.
+      - id: pumpkin_seeds
+        amount: { value: 12, unit: g }
+        default: false
+        note: >-
+          The best plant source of zinc. They soften fast — scatter them on
+          just before eating.
+        alias: pumpkin seeds
+      - id: ground_flaxseed
+        amount: { value: 10, unit: g }
+        default: false
+        note: Ground, never whole — whole flaxseed passes through undigested.
+      - id: granola
+        amount: { value: 25, unit: g }
+        default: false
+        note: >-
+          Check the label for added sugar — and it goes on last; see the
+          method.
+      - id: walnuts
+        amount: { value: 15, unit: g }
+        default: false
+        note: >-
+          The omega-3 nut. They go rancid fast — store them in the fridge or
+          freezer.
+      - id: almonds
+        amount: { value: 12, unit: g }
+        default: false
+        note: Sliced stays crisp longer than whole or chopped.
+      - id: honey
+        amount: { value: 14, unit: g }
+        default: false
+        note: >-
+          A small drizzle if the fruit isn't sweet enough — the one added
+          sugar on offer.
+      - id: cinnamon
+        amount: { value: 1, unit: g }
+        default: false
+        note: Ceylon over cassia for a daily bowl — far less coumarin.
+---
+
+import Step from '../../components/Step.astro';
+import Ref from '../../components/Ref.astro';
+
+<ol class="steps">
+
+<Step id="soak" title="Night before">
+  Combine the <Ref of="oats" /> and <Ref of="chia" /> in a jar or container.
+  Pour in the <Ref of="liquid" />, add the <Ref of="vanilla" /> and
+  <Ref of="salt" />, and stir well. Cover and refrigerate overnight — six
+  hours at minimum.
+</Step>
+
+<Step id="morning" title="Morning">
+  Scoop the set base into a big bowl — it should be thick and creamy. Too
+  thick? Loosen it with a splash of water or <Ref of="liquid" />.
+</Step>
+
+<Step id="add_fruit" title="Add the fruit">
+  Top with the <Ref of="fruits" />, fresh or thawed from frozen. The delicate
+  ones — banana, kiwi, raspberries — always go in fresh in the morning:
+  overnight they brown, turn bitter, or fall apart.
+</Step>
+
+<Step id="finish" title="Finish" when="count(toppings) > 0">
+  Add the <Ref of="toppings" /> and eat right away — the contrast between
+  the cold, creamy base and whatever you put on top is the point of the
+  bowl.
+</Step>
+
+<Step id="granola_last" title="Granola goes on last" when="has(toppings, 'granola')">
+  The <Ref of="toppings" fill="granola" /> goes on right before the first
+  spoonful — it turns soggy within minutes of touching the wet base.
+</Step>
+
+<Step id="seeds_last" title="Seeds just before eating" when="has(toppings, 'pumpkin_seeds')">
+  Scatter the <Ref of="toppings" fill="pumpkin_seeds" /> on just before
+  eating — they soften almost immediately on contact with the base.
+</Step>
+
+</ol>
+
+<div class="lang-en-US">
+
+### Tips
+
+- Stays fresh for 3 days in the fridge. It gets tangier each day as the kefir
+  cultures stay active.
+- Frozen berries are nutritionally equivalent to fresh, and often cheaper.
+- Too thick in the morning? Add a splash of water or kefir.
+- Meal prep: store the oat-and-kefir base and the fruit separately, and add
+  the fruit each morning.
+
+</div>
+
+<div class="lang-ja-JP">
+
+### コツ
+
+- 冷蔵庫で3日間保存可能。日を追うごとにケフィアの菌が活発で酸味が増す。
+- 冷凍ベリーは栄養価がほぼ同等で、コストも安いことが多い。
+- 朝に固すぎる場合は、水かケフィアを少量加える。
+- 作り置きはオーツとケフィアのベースとフルーツを別々に保存し、毎朝フルーツを加える。
+
+</div>
+
+<div class="lang-zh-CN">
+
+### 小贴士
+
+- 冷藏可保存3天。开菲尔的菌持续活跃，酸味会一天比一天明显。
+- 冷冻莓果的营养与新鲜的相当，而且往往更便宜。
+- 早上太稠？加少量水或开菲尔。
+- 备餐做法：燕麦开菲尔基底和水果分开存放，每天早上再加水果。
+
+</div>

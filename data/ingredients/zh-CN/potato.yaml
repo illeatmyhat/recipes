@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/potato.yaml — locale-specific fields only.
+names: 土豆
+aliases:
+  - 马铃薯
+aisle: produce

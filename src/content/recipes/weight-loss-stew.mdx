@@ -1,0 +1,306 @@
+---
+title: High-Volume Weight-Loss Stew
+slug: weight-loss-stew
+hero_image: ./images/weight-loss-stew.jpg
+locales: [en-US, ja-JP, zh-CN]
+customize_title: Customize your pot
+pattern: >-
+  High volume, high fiber, enough protein, low calorie density. Your stomach
+  senses volume, not calories — a liquid meal this size keeps you full for
+  hours. No ingredient is sacred; every role serves this goal, and any swap
+  that preserves it preserves the dish.
+servings:
+  min: 1
+  max: 8
+  default: 4
+knobs:
+  thickness:
+    kind: scalar
+    label: Thickness
+    why: >-
+      The lentils are the thickener, so this scales just them. Thicker also
+      means more protein and fibre per bowl.
+    min: 0.75
+    max: 1.5
+    step: 0.25
+    default: 1
+  blend:
+    kind: bool
+    label: Blend for creaminess
+    why: >-
+      Puréeing part of the pot makes the broth creamy with zero cream — turn
+      this on and the method gains a step.
+    default: false
+constraints:
+  - when: "!has(seasonings, 'salt') && !has(seasonings, 'soy_sauce')"
+    error: >-
+      Keep at least one salt source — with neither salt nor soy sauce the pot
+      is genuinely unseasoned, and no spice can fix that.
+  - when: "!has(added_fat, 'olive_oil')"
+    warn: >-
+      Water-sautéing works — keep an eye on the pot and add splashes of water
+      as the aromatics start to catch.
+roles:
+  added_fat:
+    label: Added fat
+    why: >-
+      The whole pot's fat budget is one tablespoon — a flavour carrier, not
+      aroma (the volatiles boil off in a stew anyway). Skippable: you can
+      water-sauté instead.
+    range: { min: 0, max: 1 }
+    fills:
+      - id: olive_oil
+        amount: { value: 15, unit: ml }
+        default: true
+        note: One tablespoon — all the added fat in the pot.
+  aromatics:
+    label: Aromatics
+    why: The flavour base, built from near-calorie-free vegetables — depth without density.
+    range: { min: 1 }
+    fills:
+      - id: onion
+        amount: { value: 200, unit: g }
+        default: true
+        note: Roughly one large onion, in big chunks.
+      - id: garlic
+        amount: { value: 12, unit: g }
+        default: true
+        note: About four cloves, in big pieces.
+  lentils:
+    label: Lentils
+    why: >-
+      Load-bearing — protein, fibre, and iron, and they thicken the broth.
+      Nothing else here does both jobs, so this role has no alternative.
+    range: { min: 1, max: 1 }
+    scale: { 'thickness.0.75': 0.75, 'thickness.1.25': 1.25, 'thickness.1.5': 1.5 }
+    fills:
+      - id: lentils
+        amount: { value: 96, unit: g }
+        default: true
+        note: About ½ cup dry. Brown or green hold their shape in a stew.
+        alias: lentils
+  protein:
+    label: Protein
+    why: >-
+      Satiety needs protein — but the pattern needs it LEAN, so it stays
+      filling per calorie. A fatty cut would wreck the maths.
+    range: { min: 1, max: 2 }
+    amount: { value: 396, unit: g }
+    fills:
+      - id: tofu
+        default: true
+        note: One block. Just drain — no need to press. Crumble it into the pot.
+      - id: chicken_breast
+        amount: { value: 250, unit: g }
+        why: >-
+          The leanest meat option — the same satiety job as the tofu at
+          similar calories. But breast dries out when over-simmered, so it
+          joins at the 20-minute mark, not the start. See the method.
+        note: About one large breast, cut bite-size.
+  potato:
+    label: Potatoes
+    why: >-
+      The satiety star — dense, cheap volume. Reheated leftovers form
+      resistant starch, even better the next day.
+    range: { min: 1, max: 1 }
+    fills:
+      - id: potato
+        amount: { value: 550, unit: g }
+        default: true
+        note: The bulk of the pot — cut large for a stew with bite.
+        alias: potatoes
+  vegetables:
+    label: Vegetables
+    why: Bulk volume and fibre at almost no calories — the engine of the high-volume idea.
+    range: { min: 1 }
+    fills:
+      - id: carrots
+        amount: { value: 200, unit: g }
+        default: true
+        note: Two or three carrots, cut large.
+      - id: celery
+        amount: { value: 160, unit: g }
+        default: true
+        note: About four stalks. A savoury backbone.
+      - id: mushrooms
+        amount: { value: 227, unit: g }
+        default: true
+        note: About 8 oz. A quick rinse is fine.
+      - id: diced_tomatoes
+        amount: { value: 411, unit: g }
+        default: true
+        note: One can, juice and all — body and a little tang.
+        alias: diced tomatoes
+  greens:
+    label: Greens
+    why: Volume and micronutrients at almost no calories, stirred in at the end so they keep some body.
+    range: { min: 1, max: 2 }
+    amount: { value: 60, unit: g }
+    fills:
+      - id: spinach
+        default: true
+        note: About two cups. Wilts in a minute off the heat.
+  seasonings:
+    label: Seasonings
+    why: Umami and warmth at near-zero calories — why this doesn't taste like diet food.
+    range: { min: 2, max: 6 }
+    fills:
+      - id: soy_sauce
+        amount: { value: 30, unit: ml }
+        default: true
+        note: About 2 tbsp. Slow-cooked umami for ~20 kcal. Low-sodium so you control the salt.
+      - id: cumin
+        amount: { value: 2, unit: g }
+        default: true
+        note: About a teaspoon. A warm, earthy base note.
+      - id: smoked_paprika
+        amount: { value: 2, unit: g }
+        default: true
+        note: About a teaspoon. Smoky depth without any meat.
+      - id: salt
+        amount: { value: 2, unit: g }
+        default: true
+        note: To taste, at the end, after the soy sauce.
+        alias: salt
+      - id: black_pepper
+        amount: { value: 1, unit: g }
+        default: true
+        note: A few grinds with the other seasonings.
+  extras:
+    label: Optional
+    why: A brightening accent if you want it — not needed for the pattern.
+    range: { min: 0 }
+    fills:
+      - id: ginger
+        amount: { value: 3, unit: g }
+        default: false
+        note: A little ground ginger brightens the whole pot.
+---
+
+import Step from '../../components/Step.astro';
+import Ref from '../../components/Ref.astro';
+
+<ol class="steps">
+
+<Step id="prep_aromatics" title="Prep the aromatics">
+  Chop the <Ref of="aromatics" /> into big pieces — this is a chunky stew, so
+  keep everything with some bite.
+</Step>
+
+<Step id="start_base_oil" title="Start the base" when="has(added_fat, 'olive_oil')">
+  Heat a Dutch oven over medium with the <Ref of="added_fat" /> — all the added
+  fat for the whole pot. Add the <Ref of="aromatics" /> and let them soften.
+</Step>
+
+<Step id="start_base_dry" title="Start the base" when="!has(added_fat, 'olive_oil')">
+  Heat a dry Dutch oven over medium and water-sauté: add the
+  <Ref of="aromatics" /> with a splash of water and let them soften, adding a
+  little more water whenever the pot starts to catch.
+</Step>
+
+<Step id="add_lentils" title="Add the lentils">
+  Rinse the <Ref of="lentils" /> and stir them in — they'll thicken the broth
+  as they cook.
+</Step>
+
+<Step id="add_protein" title="Add the protein" when="has(protein, 'tofu')">
+  Drain the <Ref of="protein" fill="tofu" /> — no need to press it — and break
+  it into the pot in big chunks.
+</Step>
+
+<Step id="hold_chicken" title="Hold the chicken back" when="has(protein, 'chicken_breast')">
+  Don't add the <Ref of="protein" fill="chicken_breast" /> yet — breast dries
+  out over a full simmer. Cut it bite-size and stir it in at the 20-minute
+  mark; it cooks through in the last 10 minutes.
+</Step>
+
+<Step id="season" title="Season">
+  Add the <Ref of="seasonings" /> and let them cook a few minutes so the
+  flavors open up.
+</Step>
+
+<Step id="soy_umami" title="The umami shortcut" when="has(seasonings, 'soy_sauce')">
+  The <Ref of="seasonings" fill="soy_sauce" /> is doing the slow-cooker's job —
+  a few minutes of simmering reads like hours of braising.
+</Step>
+
+<Step id="add_ginger" title="Brighten it" when="has(extras, 'ginger')">
+  Stir in the <Ref of="extras" fill="ginger" /> — a small spoonful brightens
+  the whole pot.
+</Step>
+
+<Step id="rinse_mushrooms" title="Prep the mushrooms" when="has(vegetables, 'mushrooms')">
+  Give the <Ref of="vegetables" fill="mushrooms" /> a quick rinse — no need to
+  scrub or peel.
+</Step>
+
+<Step id="add_vegetables" title="Add the vegetables">
+  Add the <Ref of="potato" /> and the <Ref of="vegetables" />, with everything
+  that needs a knife cut into large chunks — big pieces keep the stew chunky.
+  Let it all cook down for a moment.
+</Step>
+
+<Step id="tomato_juice" title="Tomatoes, juice and all" when="has(vegetables, 'diced_tomatoes')">
+  The <Ref of="vegetables" fill="diced_tomatoes" /> go in juice and all — their
+  liquid is the start of the broth.
+</Step>
+
+<Step id="simmer" title="Simmer">
+  Cover with just enough water to reach the top of the ingredients. Put the lid
+  on, drop to low heat, and simmer 25–30 minutes until the <Ref of="lentils" />
+  are soft and the broth has thickened.
+</Step>
+
+<Step id="blend_half" title="Blend for creaminess" when="blend">
+  Ladle about a third of the pot into a blender (or use a stick blender right
+  in the pot), purée, and stir it back in — a creamy broth with zero cream.
+</Step>
+
+<Step id="finish_greens" title="Finish with greens">
+  Off the heat, stir in the <Ref of="greens" /> and let them wilt. Serve in big
+  bowls — one serving is a huge, filling portion.
+</Step>
+
+</ol>
+
+<div class="lang-en-US">
+
+### Tips
+
+- The formula matters more than the exact recipe: **high volume, high fiber,
+  enough protein, low calorie density.** Swap the vegetables, the protein, or
+  the spices and you'll still hit the same goal.
+- Liquid-based meals like stews and soups feel fuller for longer at far fewer
+  calories than a dry meal of the same size — your stomach senses volume, not
+  just calories.
+- Reheated the next day, the potatoes turn into resistant starch — great for
+  satiety and a little better for you than fresh.
+- Use low-sodium soy sauce so you control the final salt level yourself.
+
+</div>
+
+<div class="lang-ja-JP">
+
+### コツ
+
+- 正確なレシピより**構造**が大事 — 高ボリューム、高食物繊維、十分なタンパク質、
+  低カロリー密度。野菜・タンパク質・スパイスを入れ替えても同じ目的を達成できる。
+- シチューやスープのような液体ベースの食事は、同じ量の乾いた食事よりずっと少ない
+  カロリーで長く満腹感が続く。胃はカロリーではなく「量」を感じ取る。
+- 翌日に温め直すとじゃがいもがレジスタントスターチに変わり、満腹感が高まる。
+- 減塩しょうゆを使い、最終的な塩分は自分で調整する。
+
+</div>
+
+<div class="lang-zh-CN">
+
+### 小贴士
+
+- 公式比配方重要：**大体积、高纤维、足量蛋白质、低热量密度。**
+  换蔬菜、换蛋白质、换香料，目标不变就还是这道菜。
+- 炖菜和汤这类流食，比同体积的干食热量低得多却更顶饱 — 胃感知的是体积，
+  不只是热量。
+- 第二天加热再吃，土豆会转化成抗性淀粉，更扛饿也更健康一点。
+- 用低钠酱油，最终咸度自己把控。
+
+</div>

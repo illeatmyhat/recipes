@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/granola.yaml — locale-specific fields only.
+names: 格兰诺拉麦片
+aliases:
+  - 烘烤燕麦脆
+aisle: dry_goods

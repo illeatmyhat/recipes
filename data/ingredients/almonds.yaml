@@ -1,0 +1,17 @@
+id: almonds
+fdc_id: 170567
+nutrition:
+  per_100g:
+    calories: 579
+    fat: 49.93
+    saturated_fat: 3.802
+    trans_fat: 0.015
+    cholesterol: 0
+    sodium: 1
+    carbohydrates: 21.55
+    fiber: 12.5
+    sugars: 4.35
+    protein: 21.15
+    calcium: 269
+    iron: 3.71
+density_g_per_ml: null

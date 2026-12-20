@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/ground_flaxseed.yaml — locale-specific fields only.
+names: 亚麻籽粉
+aliases:
+  - 亚麻仁粉
+aisle: dry_goods

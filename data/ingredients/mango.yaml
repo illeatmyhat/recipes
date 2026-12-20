@@ -1,0 +1,17 @@
+id: mango
+fdc_id: 169910
+nutrition:
+  per_100g:
+    calories: 60
+    fat: 0.38
+    saturated_fat: 0.092
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 1
+    carbohydrates: 14.98
+    fiber: 1.6
+    sugars: 13.66
+    protein: 0.82
+    calcium: 11
+    iron: 0.16
+density_g_per_ml: null

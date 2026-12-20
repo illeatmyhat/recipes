@@ -1,0 +1,17 @@
+id: kiwi
+fdc_id: 168153
+nutrition:
+  per_100g:
+    calories: 61
+    fat: 0.52
+    saturated_fat: 0.029
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 3
+    carbohydrates: 14.66
+    fiber: 3
+    sugars: 8.99
+    protein: 1.14
+    calcium: 34
+    iron: 0.31
+density_g_per_ml: null

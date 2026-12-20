@@ -1,0 +1,6 @@
+# zh-CN ingredient data for data/ingredients/chicken_breast.yaml — locale-specific fields only.
+names: 鸡胸肉（去皮）
+aliases:
+  - 鸡大胸
+  - 鸡脯肉
+aisle: meat_seafood

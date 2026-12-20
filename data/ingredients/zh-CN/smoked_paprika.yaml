@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/smoked_paprika.yaml — locale-specific fields only.
+names: 烟熏红椒粉
+aliases:
+  - 烟熏甜椒粉
+aisle: spices

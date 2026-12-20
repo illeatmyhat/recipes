@@ -1,0 +1,17 @@
+id: olive_oil
+fdc_id: 171413
+nutrition:
+  per_100g:
+    calories: 884
+    fat: 100
+    saturated_fat: 13.808
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 2
+    carbohydrates: 0
+    fiber: 0
+    sugars: 0
+    protein: 0
+    calcium: 1
+    iron: 0.56
+density_g_per_ml: 0.91

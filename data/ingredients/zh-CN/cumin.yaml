@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/cumin.yaml — locale-specific fields only.
+names: 孜然粉
+aliases:
+  - 小茴香粉
+aisle: spices

@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/celery.yaml — locale-specific fields only.
+names: 芹菜
+aliases:
+  - 西芹
+aisle: produce

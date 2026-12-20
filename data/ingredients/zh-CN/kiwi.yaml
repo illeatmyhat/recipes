@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/kiwi.yaml — locale-specific fields only.
+names: 猕猴桃
+aliases:
+  - 奇异果
+aisle: produce

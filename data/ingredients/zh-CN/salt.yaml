@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/salt.yaml — locale-specific fields only.
+names: 食盐
+aliases:
+  - 盐
+aisle: condiments

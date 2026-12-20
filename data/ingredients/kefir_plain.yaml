@@ -1,0 +1,17 @@
+id: kefir_plain
+fdc_id: 170904
+nutrition:
+  per_100g:
+    calories: 43
+    fat: 1.02
+    saturated_fat: 0.66
+    trans_fat: 0.037
+    cholesterol: 5
+    sodium: 40
+    carbohydrates: 4.77
+    fiber: 0
+    sugars: 4.61
+    protein: 3.79
+    calcium: 130
+    iron: 0.04
+density_g_per_ml: 1.03

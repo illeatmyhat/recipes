@@ -1,0 +1,17 @@
+id: cinnamon
+fdc_id: 171320
+nutrition:
+  per_100g:
+    calories: 247
+    fat: 1.24
+    saturated_fat: 0.345
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 10
+    carbohydrates: 80.59
+    fiber: 53.1
+    sugars: 2.17
+    protein: 3.99
+    calcium: 1002
+    iron: 8.32
+density_g_per_ml: 0.53

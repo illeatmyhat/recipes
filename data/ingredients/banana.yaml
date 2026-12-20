@@ -1,0 +1,17 @@
+id: banana
+fdc_id: 173944
+nutrition:
+  per_100g:
+    calories: 89
+    fat: 0.33
+    saturated_fat: 0.112
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 1
+    carbohydrates: 22.84
+    fiber: 2.6
+    sugars: 12.23
+    protein: 1.09
+    calcium: 5
+    iron: 0.26
+density_g_per_ml: null

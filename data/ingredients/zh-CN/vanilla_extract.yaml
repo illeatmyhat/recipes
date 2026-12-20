@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/vanilla_extract.yaml — locale-specific fields only.
+names: 香草精
+aliases:
+  - 香草提取液
+aisle: spices

@@ -1,0 +1,17 @@
+id: granola
+fdc_id: 171646
+nutrition:
+  per_100g:
+    calories: 489
+    fat: 24.31
+    saturated_fat: 3.96
+    trans_fat: 0.023
+    cholesterol: 0
+    sodium: 26
+    carbohydrates: 53.88
+    fiber: 8.9
+    sugars: 19.8
+    protein: 13.67
+    calcium: 76
+    iron: 3.95
+density_g_per_ml: null

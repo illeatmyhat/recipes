@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/pumpkin_seeds.yaml — locale-specific fields only.
+names: 南瓜子（去壳）
+aliases:
+  - 白瓜子
+aisle: dry_goods

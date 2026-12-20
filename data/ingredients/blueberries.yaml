@@ -1,0 +1,17 @@
+id: blueberries
+fdc_id: 171711
+nutrition:
+  per_100g:
+    calories: 57
+    fat: 0.33
+    saturated_fat: 0.028
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 1
+    carbohydrates: 14.49
+    fiber: 2.4
+    sugars: 9.96
+    protein: 0.74
+    calcium: 6
+    iron: 0.28
+density_g_per_ml: null

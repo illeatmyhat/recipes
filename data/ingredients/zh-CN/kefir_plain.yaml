@@ -1,0 +1,6 @@
+# zh-CN ingredient data for data/ingredients/kefir_plain.yaml — locale-specific fields only.
+names: 开菲尔（原味）
+aliases:
+  - 克非尔
+  - 发酵乳
+aisle: dairy_eggs

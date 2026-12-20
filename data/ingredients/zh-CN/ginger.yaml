@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/ginger.yaml — locale-specific fields only.
+names: 姜粉
+aliases:
+  - 生姜粉
+aisle: spices

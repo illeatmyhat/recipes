@@ -1,0 +1,17 @@
+id: strawberries
+fdc_id: 167762
+nutrition:
+  per_100g:
+    calories: 32
+    fat: 0.3
+    saturated_fat: 0.015
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 1
+    carbohydrates: 7.68
+    fiber: 2
+    sugars: 4.89
+    protein: 0.67
+    calcium: 16
+    iron: 0.41
+density_g_per_ml: null

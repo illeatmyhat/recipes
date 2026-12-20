@@ -1,0 +1,17 @@
+id: raspberries
+fdc_id: 167755
+nutrition:
+  per_100g:
+    calories: 52
+    fat: 0.65
+    saturated_fat: 0.019
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 1
+    carbohydrates: 11.94
+    fiber: 6.5
+    sugars: 4.42
+    protein: 1.2
+    calcium: 25
+    iron: 0.69
+density_g_per_ml: null

@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/tofu.yaml — locale-specific fields only.
+names: 豆腐
+aliases:
+  - 老豆腐
+aisle: tofu_soy

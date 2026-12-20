@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/walnuts.yaml — locale-specific fields only.
+names: 核桃（生）
+aliases:
+  - 核桃仁
+aisle: dry_goods

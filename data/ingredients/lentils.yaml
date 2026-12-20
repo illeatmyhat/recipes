@@ -1,0 +1,17 @@
+id: lentils
+fdc_id: 172420
+nutrition:
+  per_100g:
+    calories: 352
+    fat: 1.06
+    saturated_fat: 0.154
+    trans_fat: 0
+    cholesterol: 0
+    sodium: 6
+    carbohydrates: 63.35
+    fiber: 10.7
+    sugars: 2.03
+    protein: 24.63
+    calcium: 35
+    iron: 6.51
+density_g_per_ml: null

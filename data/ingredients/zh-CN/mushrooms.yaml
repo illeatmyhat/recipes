@@ -1,0 +1,6 @@
+# zh-CN ingredient data for data/ingredients/mushrooms.yaml — locale-specific fields only.
+names: 白蘑菇
+aliases:
+  - 口蘑
+  - 双孢菇
+aisle: produce

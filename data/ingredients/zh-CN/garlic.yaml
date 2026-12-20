@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/garlic.yaml — locale-specific fields only.
+names: 大蒜
+aliases:
+  - 蒜
+aisle: produce

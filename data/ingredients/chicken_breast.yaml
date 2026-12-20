@@ -1,0 +1,17 @@
+id: chicken_breast
+fdc_id: 171077
+nutrition:
+  per_100g:
+    calories: 120
+    fat: 2.62
+    saturated_fat: 0.563
+    trans_fat: 0.007
+    cholesterol: 73
+    sodium: 45
+    carbohydrates: 0
+    fiber: 0
+    sugars: 0
+    protein: 22.5
+    calcium: 5
+    iron: 0.37
+density_g_per_ml: null

@@ -1,0 +1,5 @@
+# zh-CN ingredient data for data/ingredients/peach.yaml — locale-specific fields only.
+names: 桃子
+aliases:
+  - 水蜜桃
+aisle: produce
